@@ -1,0 +1,65 @@
+{
+  "item": {
+    "id": "979877018980",
+    "restype": "watchface",
+    "name": "城市天际线",
+    "description": "《城市：天际线》是一款高自由度掌上像素城市建造模拟游戏，让你从零规划并经营一座现代大都会。游戏支持双车道、林荫道、高速路与高架桥自由架设，可随心划分住宅、商业、工业与办公分区并实时响应需求；内置70组高清像素地标与四档自由缩放视野，涵盖医疗、消防、警务等市政配套，以及供电、供水、交通等12维信息视图和税率预算调控。更支持晴朗白昼、琥珀黄昏与霓虹夜晚动态流转，及原版、现代日式、欧美三大风格切换。\n\n适配机型与固件版本：\n\n* 小米手环 9（v3.1.35）\n* 小米手环 9 Pro（v3.1.190）\n* 小米手环 10（v3.1.33）\n* 小米手环 10 Pro（v3.101.043 / v4.103.053）\n* 小米手环 11（v4.100.179 / v4.100.211）",
+    "preview": [
+      "media/66723.png",
+      "media/66721.png",
+      "media/66725.png",
+      "media/66726.png",
+      "media/66722.png",
+      "media/66724.png"
+    ],
+    "icon": "media/66720.png",
+    "cover": "media/66727.png",
+    "author": [
+      {
+        "name": "bandbbs_487470",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.136",
+      "file_name": "downloads/cs-skylines-band10-379103302.bin",
+      "versionCode": 65672
+    },
+    "xmb10nfc": {
+      "version": "1.0.136",
+      "file_name": "downloads/cs-skylines-band10-379103302.bin",
+      "versionCode": 65672
+    },
+    "xmb10p": {
+      "version": "1.0.136",
+      "file_name": "downloads/cs-skylines-band10pro-379104302 (2).bin",
+      "versionCode": 65672
+    },
+    "xmb11": {
+      "version": "1.0.136",
+      "file_name": "downloads/cs-skylines-band11-379117902.bin",
+      "versionCode": 65672
+    },
+    "xmb11nfc": {
+      "version": "1.0.136",
+      "file_name": "downloads/cs-skylines-band11-379117902.bin",
+      "versionCode": 65672
+    },
+    "xmb9": {
+      "version": "1.0.136",
+      "file_name": "downloads/cs-skylines-band9-379135001 (30).bin",
+      "versionCode": 65672
+    },
+    "xmb9p": {
+      "version": "1.0.136",
+      "file_name": "downloads/cs-skylines-pro-379190001 (13).bin",
+      "versionCode": 65672
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
